@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.0.7
+Review data for publishes is now handled correctly
+
 # v0.0.6
 Dependencies are now handled correctly
 
@@ -27,6 +30,8 @@ Publish data is now loaded using framework prior to registering publishes
 
 # v0.0.1
 Initial Release
+
+
 
 
 
