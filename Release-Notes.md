@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.0
+Several minor improvements:
+
+*Details:*
+- Added sg_workspace as a required field & updated to use the new published_files field on the Revision entity
+- App no longer requires/uses Perforce workspace for user
+- Updated to use new framework versioning syntax
+- Removed some old code
+
 # v0.0.7
 Review data for publishes is now handled correctly
 
@@ -30,6 +39,8 @@ Publish data is now loaded using framework prior to registering publishes
 
 # v0.0.1
 Initial Release
+
+
 
 
 
