@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.3
+Fixed minor bug with some fallback code to handle a legacy Shotgun field issue
+
 # v0.1.2
 Added additional debug output and error checking
 
@@ -45,6 +48,8 @@ Publish data is now loaded using framework prior to registering publishes
 
 # v0.0.1
 Initial Release
+
+
 
 
 
